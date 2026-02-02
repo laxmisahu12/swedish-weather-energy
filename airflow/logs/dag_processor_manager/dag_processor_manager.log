@@ -41355,3 +41355,27 @@ File Path                                     PID    Runtime      # DAGs    # Er
 /opt/airflow/dags/smhi_weather_ingestion_.py                           1           0  0.21s           2026-02-02T20:19:12
 /opt/airflow/dags/test_pipeline.py                                     1           0  0.06s           2026-02-02T20:19:12
 ================================================================================
+[2026-02-02T20:20:01.744+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/test_snowflake.py                                    1           0  0.04s           2026-02-02T20:19:43
+/opt/airflow/dags/svk_energy_ingestion.py                              1           0  0.23s           2026-02-02T20:19:43
+/opt/airflow/dags/smhi_dag.py                                          1           0  0.06s           2026-02-02T20:19:43
+/opt/airflow/dags/smhi_weather_ingestion_.py                           1           0  0.27s           2026-02-02T20:19:43
+/opt/airflow/dags/test_pipeline.py                                     1           0  0.06s           2026-02-02T20:19:43
+================================================================================
+[2026-02-02T20:20:32.326+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/test_snowflake.py                                    1           0  0.05s           2026-02-02T20:20:14
+/opt/airflow/dags/svk_energy_ingestion.py                              1           0  0.18s           2026-02-02T20:20:14
+/opt/airflow/dags/smhi_dag.py                                          1           0  0.06s           2026-02-02T20:20:14
+/opt/airflow/dags/smhi_weather_ingestion_.py                           1           0  0.22s           2026-02-02T20:20:14
+/opt/airflow/dags/test_pipeline.py                                     1           0  0.06s           2026-02-02T20:20:14
+================================================================================
