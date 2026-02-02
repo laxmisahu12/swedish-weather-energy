@@ -1,0 +1,37 @@
+[2026-01-28T14:12:04.933+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: smhi_weather_ingestion_.load_to_bronze scheduled__2026-01-28T13:00:00+00:00 [queued]>
+[2026-01-28T14:12:04.938+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: smhi_weather_ingestion_.load_to_bronze scheduled__2026-01-28T13:00:00+00:00 [queued]>
+[2026-01-28T14:12:04.942+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-01-28T14:12:04.947+0000] {taskinstance.py:2191} INFO - Executing <Task(SnowflakeOperator): load_to_bronze> on 2026-01-28 13:00:00+00:00
+[2026-01-28T14:12:04.950+0000] {standard_task_runner.py:60} INFO - Started process 34864 to run task
+[2026-01-28T14:12:04.952+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'smhi_weather_ingestion_', 'load_to_bronze', 'scheduled__2026-01-28T13:00:00+00:00', '--job-id', '103', '--raw', '--subdir', 'DAGS_FOLDER/smhi_weather_ingestion_.py', '--cfg-path', '/tmp/tmptaa7lb92']
+[2026-01-28T14:12:04.956+0000] {standard_task_runner.py:88} INFO - Job 103: Subtask load_to_bronze
+[2026-01-28T14:12:04.977+0000] {task_command.py:423} INFO - Running <TaskInstance: smhi_weather_ingestion_.load_to_bronze scheduled__2026-01-28T13:00:00+00:00 [running]> on host 2baa3d805bc9
+[2026-01-28T14:12:05.014+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='smhi_weather_ingestion_' AIRFLOW_CTX_TASK_ID='load_to_bronze' AIRFLOW_CTX_EXECUTION_DATE='2026-01-28T13:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-28T13:00:00+00:00'
+[2026-01-28T14:12:05.014+0000] {sql.py:276} INFO - Executing: 
+        INSERT INTO WEATHER_ENERGY.BRONZE.RAW_SMHI_WEATHER (location, timestamp, temperature)
+        SELECT value:location, value:timestamp, value:temperature
+        FROM TABLE(FLATTEN(input => PARSE_JSON('[{"city": "Stockholm", "temp": "16.7", "timestamp": "2025-09-20T01:00:00"}, {"city": "Gothenburg", "temp": "17.1", "timestamp": "2025-09-20T01:00:00"}, {"city": "Malm\u00f6", "temp": "15.8", "timestamp": "2025-09-20T01:00:00"}]')))
+        
+[2026-01-28T14:12:05.155+0000] {base.py:83} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2026-01-28T14:12:05.160+0000] {base.py:83} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2026-01-28T14:12:05.160+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.11.8, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2026-01-28T14:12:05.160+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2026-01-28T14:12:06.412+0000] {cursor.py:1028} INFO - query: [ALTER SESSION SET autocommit=False]
+[2026-01-28T16:17:10.177+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-28T16:17:10.186+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-01-28T16:17:10.187+0000] {sql.py:450} INFO - Running statement: INSERT INTO WEATHER_ENERGY.BRONZE.RAW_SMHI_WEATHER (location, timestamp, temperature)
+        SELECT value:location, value:timestamp, value:temperature
+        FROM TABLE(FLATTEN(input => PARSE_JSON('[{"city": "Stockholm", "temp": "16.7", "timestamp": "2025-09-20T01:00:00"}, {"city": "Gothenburg", "temp": "17.1", "timestamp": "2025-09-20T01:00:00"}, {"city": "Malm\u00f6", "temp": "15.8", "timestamp": "2025-09-20T01:00:00"}]'))), parameters: None
+[2026-01-28T16:17:10.188+0000] {cursor.py:1028} INFO - query: [INSERT INTO WEATHER_ENERGY.BRONZE.RAW_SMHI_WEATHER (location, timestamp, tempera...]
+[2026-01-28T16:17:11.245+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-28T16:17:11.246+0000] {sql.py:459} INFO - Rows affected: 3
+[2026-01-28T16:17:11.248+0000] {snowflake.py:400} INFO - Rows affected: 3
+[2026-01-28T16:17:11.249+0000] {snowflake.py:401} INFO - Snowflake query id: 01c20982-0005-02ed-0001-31ba0001ca16
+[2026-01-28T16:17:11.249+0000] {cursor.py:1028} INFO - query: [COMMIT]
+[2026-01-28T16:17:11.504+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-28T16:17:11.504+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-01-28T16:17:11.505+0000] {connection.py:718} INFO - closed
+[2026-01-28T16:17:11.527+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2026-01-28T16:17:11.618+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=smhi_weather_ingestion_, task_id=load_to_bronze, execution_date=20260128T130000, start_date=20260128T141204, end_date=20260128T161711
+[2026-01-28T16:17:11.658+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-28T16:17:11.691+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

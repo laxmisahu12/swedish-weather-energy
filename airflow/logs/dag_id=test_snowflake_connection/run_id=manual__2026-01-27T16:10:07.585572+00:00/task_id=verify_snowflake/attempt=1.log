@@ -1,0 +1,32 @@
+[2026-01-27T16:10:08.978+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: test_snowflake_connection.verify_snowflake manual__2026-01-27T16:10:07.585572+00:00 [queued]>
+[2026-01-27T16:10:08.983+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: test_snowflake_connection.verify_snowflake manual__2026-01-27T16:10:07.585572+00:00 [queued]>
+[2026-01-27T16:10:08.983+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-01-27T16:10:08.990+0000] {taskinstance.py:2191} INFO - Executing <Task(SnowflakeOperator): verify_snowflake> on 2026-01-27 16:10:07.585572+00:00
+[2026-01-27T16:10:08.994+0000] {standard_task_runner.py:60} INFO - Started process 370 to run task
+[2026-01-27T16:10:08.997+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'test_snowflake_connection', 'verify_snowflake', 'manual__2026-01-27T16:10:07.585572+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/test_snowflake.py', '--cfg-path', '/tmp/tmp5t83r3rs']
+[2026-01-27T16:10:08.999+0000] {standard_task_runner.py:88} INFO - Job 6: Subtask verify_snowflake
+[2026-01-27T16:10:09.029+0000] {task_command.py:423} INFO - Running <TaskInstance: test_snowflake_connection.verify_snowflake manual__2026-01-27T16:10:07.585572+00:00 [running]> on host 2baa3d805bc9
+[2026-01-27T16:10:09.066+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='test_snowflake_connection' AIRFLOW_CTX_TASK_ID='verify_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-01-27T16:10:07.585572+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-27T16:10:07.585572+00:00'
+[2026-01-27T16:10:09.066+0000] {sql.py:276} INFO - Executing: SELECT CURRENT_VERSION();
+[2026-01-27T16:10:09.071+0000] {base.py:83} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2026-01-27T16:10:09.076+0000] {base.py:83} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2026-01-27T16:10:09.076+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.11.8, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2026-01-27T16:10:09.077+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2026-01-27T16:10:09.402+0000] {cursor.py:1028} INFO - query: [ALTER SESSION SET autocommit=False]
+[2026-01-27T16:10:09.466+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-27T16:10:09.466+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-01-27T16:10:09.466+0000] {sql.py:450} INFO - Running statement: SELECT CURRENT_VERSION();, parameters: None
+[2026-01-27T16:10:09.467+0000] {cursor.py:1028} INFO - query: [SELECT CURRENT_VERSION();]
+[2026-01-27T16:10:09.508+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-27T16:10:09.509+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-01-27T16:10:09.509+0000] {sql.py:459} INFO - Rows affected: 1
+[2026-01-27T16:10:09.510+0000] {snowflake.py:400} INFO - Rows affected: 1
+[2026-01-27T16:10:09.510+0000] {snowflake.py:401} INFO - Snowflake query id: 01c203ca-0005-02ed-0001-31ba0001510a
+[2026-01-27T16:10:09.510+0000] {cursor.py:1028} INFO - query: [COMMIT]
+[2026-01-27T16:10:09.566+0000] {cursor.py:1041} INFO - query execution done
+[2026-01-27T16:10:09.567+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-01-27T16:10:09.567+0000] {connection.py:718} INFO - closed
+[2026-01-27T16:10:09.592+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2026-01-27T16:10:09.672+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=test_snowflake_connection, task_id=verify_snowflake, execution_date=20260127T161007, start_date=20260127T161008, end_date=20260127T161009
+[2026-01-27T16:10:09.718+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-27T16:10:09.729+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,10 @@
+# Snowflake connector
+apache-airflow-providers-snowflake==5.1.0
+snowflake-connector-python==3.6.0
+
+# Data processing
+pandas==2.1.4
+requests==2.31.0
+
+# Additional utilities
+python-dotenv==1.0.0
