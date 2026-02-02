@@ -41611,3 +41611,15 @@ File Path                                     PID    Runtime      # DAGs    # Er
 /opt/airflow/dags/smhi_weather_ingestion_.py                           1           0  0.17s           2026-02-02T20:29:54
 /opt/airflow/dags/test_pipeline.py                                     1           0  0.06s           2026-02-02T20:29:54
 ================================================================================
+[2026-02-02T20:30:43.258+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/test_snowflake.py                                    1           0  0.05s           2026-02-02T20:30:25
+/opt/airflow/dags/svk_energy_ingestion.py                              1           0  0.11s           2026-02-02T20:30:24
+/opt/airflow/dags/smhi_dag.py                                          1           0  0.06s           2026-02-02T20:30:25
+/opt/airflow/dags/smhi_weather_ingestion_.py                           1           0  0.13s           2026-02-02T20:30:24
+/opt/airflow/dags/test_pipeline.py                                     1           0  0.05s           2026-02-02T20:30:25
+================================================================================
