@@ -1783,3 +1783,10 @@
 [2026-02-02T20:23:48.129+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:23:48.129+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-02T20:23:48.134+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:23:48.134+0000] {dag.py:3823} INFO - Setting next_dagrun for smoke_test_swedish_pipeline to None, run_after=None
 [2026-02-02T20:23:48.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_pipeline.py took 0.041 seconds
+[2026-02-02T20:24:18.583+0000] {processor.py:161} INFO - Started process (PID=5999) to work on /opt/airflow/dags/test_pipeline.py
+[2026-02-02T20:24:18.584+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_pipeline.py for tasks to queue
+[2026-02-02T20:24:18.584+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.584+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_pipeline.py
+[2026-02-02T20:24:18.590+0000] {processor.py:840} INFO - DAG(s) 'smoke_test_swedish_pipeline' retrieved from /opt/airflow/dags/test_pipeline.py
+[2026-02-02T20:24:18.606+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.605+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:24:18.612+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.612+0000] {dag.py:3823} INFO - Setting next_dagrun for smoke_test_swedish_pipeline to None, run_after=None
+[2026-02-02T20:24:18.633+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_pipeline.py took 0.051 seconds
