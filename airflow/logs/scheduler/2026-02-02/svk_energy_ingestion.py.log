@@ -1790,3 +1790,80 @@
 [2026-02-02T20:24:18.511+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.511+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-02T20:24:18.521+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.521+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
 [2026-02-02T20:24:18.530+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.062 seconds
+[2026-02-02T20:24:48.995+0000] {processor.py:161} INFO - Started process (PID=6018) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:24:48.996+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:24:48.999+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:48.997+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:24:49.024+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:24:49.054+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.054+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:24:49.076+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.076+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:24:49.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.099 seconds
+[2026-02-02T20:25:19.485+0000] {processor.py:161} INFO - Started process (PID=6049) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:19.487+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:25:19.489+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.488+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:19.506+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:19.529+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.528+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:19.544+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.544+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:25:19.556+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.073 seconds
+[2026-02-02T20:25:49.946+0000] {processor.py:161} INFO - Started process (PID=6080) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:49.947+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:25:49.948+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:49.947+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:49.967+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:25:49.990+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:49.990+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:50.009+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.009+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:25:50.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.079 seconds
+[2026-02-02T20:26:20.473+0000] {processor.py:161} INFO - Started process (PID=6111) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:20.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:26:20.476+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.475+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:20.509+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:20.564+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.563+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:20.629+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.628+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:26:20.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.195 seconds
+[2026-02-02T20:26:51.139+0000] {processor.py:161} INFO - Started process (PID=6142) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:51.140+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:26:51.141+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.141+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:51.162+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:26:51.190+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.189+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:51.211+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.211+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:26:51.224+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.088 seconds
+[2026-02-02T20:27:21.649+0000] {processor.py:161} INFO - Started process (PID=6173) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:21.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:27:21.653+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.652+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:21.672+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:21.703+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.703+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:21.722+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.722+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:27:21.735+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.091 seconds
+[2026-02-02T20:27:52.205+0000] {processor.py:161} INFO - Started process (PID=6204) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:52.206+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:27:52.208+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.208+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:52.228+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:27:52.249+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.248+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:52.279+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.279+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:27:52.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.097 seconds
+[2026-02-02T20:28:22.760+0000] {processor.py:161} INFO - Started process (PID=6234) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:22.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:28:22.763+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.762+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:22.787+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:22.818+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.818+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:22.840+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.839+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:28:22.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.097 seconds
+[2026-02-02T20:28:53.283+0000] {processor.py:161} INFO - Started process (PID=6266) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:53.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:28:53.286+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.285+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:53.311+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:28:53.349+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.348+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:53.366+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.366+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:28:53.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.101 seconds
+[2026-02-02T20:29:23.804+0000] {processor.py:161} INFO - Started process (PID=6297) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:23.809+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:29:23.812+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.812+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:23.824+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:23.855+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.854+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:23.867+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.867+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:29:23.877+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.075 seconds
+[2026-02-02T20:29:54.295+0000] {processor.py:161} INFO - Started process (PID=6328) to work on /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:54.298+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/svk_energy_ingestion.py for tasks to queue
+[2026-02-02T20:29:54.301+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.301+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:54.330+0000] {processor.py:840} INFO - DAG(s) 'svk_energy_ingestion' retrieved from /opt/airflow/dags/svk_energy_ingestion.py
+[2026-02-02T20:29:54.365+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.364+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:54.386+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.386+0000] {dag.py:3823} INFO - Setting next_dagrun for svk_energy_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:29:54.398+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/svk_energy_ingestion.py took 0.109 seconds

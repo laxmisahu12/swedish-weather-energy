@@ -1790,3 +1790,80 @@
 [2026-02-02T20:24:18.559+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.558+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-02T20:24:18.564+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.564+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
 [2026-02-02T20:24:18.570+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.031 seconds
+[2026-02-02T20:24:49.108+0000] {processor.py:161} INFO - Started process (PID=6025) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:24:49.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:24:49.110+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.110+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:24:49.116+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:24:49.128+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.128+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:24:49.136+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.136+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:24:49.146+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.041 seconds
+[2026-02-02T20:25:19.570+0000] {processor.py:161} INFO - Started process (PID=6056) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:19.571+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:25:19.571+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.571+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:19.577+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:19.588+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.588+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:19.593+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.593+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:25:19.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.032 seconds
+[2026-02-02T20:25:50.033+0000] {processor.py:161} INFO - Started process (PID=6087) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:50.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:25:50.034+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.034+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:50.040+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:25:50.052+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.051+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:50.058+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.057+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:25:50.064+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.034 seconds
+[2026-02-02T20:26:20.679+0000] {processor.py:161} INFO - Started process (PID=6118) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:20.680+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:26:20.680+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.680+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:20.688+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:20.702+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.702+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:20.709+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.709+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:26:20.720+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.044 seconds
+[2026-02-02T20:26:51.238+0000] {processor.py:161} INFO - Started process (PID=6149) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:51.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:26:51.239+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.239+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:51.244+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:26:51.257+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.257+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:51.262+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.262+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:26:51.269+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.033 seconds
+[2026-02-02T20:27:21.754+0000] {processor.py:161} INFO - Started process (PID=6180) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:21.755+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:27:21.755+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.755+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:21.762+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:21.774+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.774+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:21.779+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.779+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:27:21.786+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.034 seconds
+[2026-02-02T20:27:52.312+0000] {processor.py:161} INFO - Started process (PID=6211) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:52.312+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:27:52.313+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.312+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:52.318+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:27:52.330+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.330+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:52.335+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.335+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:27:52.341+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.032 seconds
+[2026-02-02T20:28:22.869+0000] {processor.py:161} INFO - Started process (PID=6242) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:22.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:28:22.870+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.870+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:22.877+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:22.889+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.889+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:22.894+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.894+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:28:22.901+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.034 seconds
+[2026-02-02T20:28:53.401+0000] {processor.py:161} INFO - Started process (PID=6273) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:53.402+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:28:53.402+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.402+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:53.407+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:28:53.421+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.421+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:53.427+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.427+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:28:53.434+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.036 seconds
+[2026-02-02T20:29:23.880+0000] {processor.py:161} INFO - Started process (PID=6302) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:23.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:29:23.881+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.881+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:23.887+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:23.901+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:23.910+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.910+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:29:23.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.045 seconds
+[2026-02-02T20:29:54.413+0000] {processor.py:161} INFO - Started process (PID=6335) to work on /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:54.413+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_snowflake.py for tasks to queue
+[2026-02-02T20:29:54.413+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.413+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:54.419+0000] {processor.py:840} INFO - DAG(s) 'test_snowflake_connection' retrieved from /opt/airflow/dags/test_snowflake.py
+[2026-02-02T20:29:54.431+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.431+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:54.436+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.436+0000] {dag.py:3823} INFO - Setting next_dagrun for test_snowflake_connection to None, run_after=None
+[2026-02-02T20:29:54.443+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_snowflake.py took 0.032 seconds

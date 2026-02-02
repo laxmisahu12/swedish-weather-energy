@@ -1790,3 +1790,80 @@
 [2026-02-02T20:24:18.612+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.612+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-02-02T20:24:18.628+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:18.628+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
 [2026-02-02T20:24:18.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.056 seconds
+[2026-02-02T20:24:49.164+0000] {processor.py:161} INFO - Started process (PID=6033) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:24:49.165+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:24:49.167+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.167+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:24:49.175+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:24:49.186+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.186+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:24:49.197+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:24:49.197+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:24:49.209+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.047 seconds
+[2026-02-02T20:25:19.613+0000] {processor.py:161} INFO - Started process (PID=6064) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:19.614+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:25:19.614+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.614+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:19.623+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:19.637+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.637+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:19.647+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:19.647+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:25:19.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.045 seconds
+[2026-02-02T20:25:50.080+0000] {processor.py:161} INFO - Started process (PID=6095) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:50.082+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:25:50.083+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.083+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:50.092+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:25:50.104+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.104+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:25:50.117+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:25:50.117+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:25:50.126+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.048 seconds
+[2026-02-02T20:26:20.746+0000] {processor.py:161} INFO - Started process (PID=6126) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:20.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:26:20.756+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.756+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:20.765+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:20.782+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.782+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:20.794+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:20.794+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:26:20.805+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.062 seconds
+[2026-02-02T20:26:51.285+0000] {processor.py:161} INFO - Started process (PID=6157) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:51.286+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:26:51.287+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.287+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:51.296+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:26:51.312+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.311+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:26:51.325+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:26:51.325+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:26:51.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.052 seconds
+[2026-02-02T20:27:21.803+0000] {processor.py:161} INFO - Started process (PID=6188) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:21.807+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:27:21.808+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.808+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:21.817+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:21.833+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.832+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:21.843+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:21.843+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:27:21.853+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.052 seconds
+[2026-02-02T20:27:52.359+0000] {processor.py:161} INFO - Started process (PID=6219) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:52.362+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:27:52.364+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.363+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:52.372+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:27:52.383+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.383+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:27:52.392+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:27:52.392+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:27:52.402+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.044 seconds
+[2026-02-02T20:28:22.916+0000] {processor.py:161} INFO - Started process (PID=6249) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:22.916+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:28:22.917+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.917+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:22.925+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:22.944+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.944+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:22.956+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:22.956+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:28:22.965+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.051 seconds
+[2026-02-02T20:28:53.450+0000] {processor.py:161} INFO - Started process (PID=6281) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:53.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:28:53.454+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.454+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:53.463+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:28:53.481+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.481+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:28:53.493+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:28:53.493+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:28:53.503+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.055 seconds
+[2026-02-02T20:29:23.941+0000] {processor.py:161} INFO - Started process (PID=6312) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:23.942+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:29:23.943+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.943+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:23.949+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:23.960+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.960+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:23.969+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:23.969+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:29:23.975+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.035 seconds
+[2026-02-02T20:29:54.460+0000] {processor.py:161} INFO - Started process (PID=6343) to work on /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:54.465+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/smhi_dag.py for tasks to queue
+[2026-02-02T20:29:54.465+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.465+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:54.475+0000] {processor.py:840} INFO - DAG(s) 'smhi_weather_ingestion' retrieved from /opt/airflow/dags/smhi_dag.py
+[2026-02-02T20:29:54.498+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.498+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-02T20:29:54.509+0000] {logging_mixin.py:188} INFO - [2026-02-02T20:29:54.509+0000] {dag.py:3823} INFO - Setting next_dagrun for smhi_weather_ingestion to 2026-02-02 19:00:00+00:00, run_after=2026-02-02 20:00:00+00:00
+[2026-02-02T20:29:54.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/smhi_dag.py took 0.060 seconds
